@@ -1,7 +1,7 @@
 ### 在Ubuntu系统下安装go的过程
 1、下载go1.9.2版本 wget https://storage.googleapis.com/golang/go1.9.2.linux-amd64.tar.gz
 
-![](C:\Users\lvqiuxia\Pictures\ubuntu下搭建go和运行zmq)
+![](C:\Users\lvqiuxia\Pictures\ubuntu下搭建go和运行zmq\1.png)
 
 
 2、解压到/usr/local下面
