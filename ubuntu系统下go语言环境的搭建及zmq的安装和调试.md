@@ -1,16 +1,19 @@
 ### 在Ubuntu系统下安装go的过程
 1、下载go1.9.2版本 wget https://storage.googleapis.com/golang/go1.9.2.linux-amd64.tar.gz
 
-![下载安装包](https://github.com/lvqiuxia/dfWIKIdot/blob/master/start.png)
+![](https://github.com/lvqiuxia/dfWIKIdot/blob/master/goUnderUbuntu/start.png)
 
 2、解压到/usr/local下面
 
-
+![](https://github.com/lvqiuxia/dfWIKIdot/blob/master/goUnderUbuntu/tarlinux.png)
 
 3、设置环境变量
 
+![](https://github.com/lvqiuxia/dfWIKIdot/blob/master/goUnderUbuntu/bashrc.png)
+
 在文件的最后添加两行环境变量
 
+![](https://github.com/lvqiuxia/dfWIKIdot/blob/master/goUnderUbuntu/export.png)
 
 4、source一下，使环境变量生效，执行go version看是否生效，如果没有的话，则重新export一下环境变量
 
